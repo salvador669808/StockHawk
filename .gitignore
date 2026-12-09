@@ -1,5 +1,0 @@
-__pycache__/
-*.pyc
-api_key.txt
-.streamlit/secrets.toml
-.env
