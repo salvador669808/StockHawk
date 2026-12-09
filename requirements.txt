@@ -1,5 +1,0 @@
-yfinance
-matplotlib
-numpy
-pandas
-anthropic
