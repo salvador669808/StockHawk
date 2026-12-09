@@ -28,10 +28,8 @@ AMBER = "#FBBF24"
 st.markdown(
     f"""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap');
-
 html, body, [class*="css"], .stApp {{
-    font-family: 'Inter', sans-serif;
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     color: {TEXT};
 }}
 .stApp {{
@@ -39,7 +37,7 @@ html, body, [class*="css"], .stApp {{
                 radial-gradient(900px 500px at 100% 0%, #3a1a4f 0%, transparent 55%),
                 {BG};
 }}
-h1, h2, h3, h4 {{ font-family: 'Space Grotesk', sans-serif !important; letter-spacing: -0.01em; }}
+h1, h2, h3, h4 {{ font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif !important; letter-spacing: -0.01em; }}
 header[data-testid="stHeader"] {{ background: transparent; }}
 section[data-testid="stSidebar"] {{
     background: linear-gradient(180deg, #121836 0%, #0d1229 100%);
@@ -62,7 +60,7 @@ section[data-testid="stSidebar"] {{
     box-shadow: 0 8px 24px rgba(0,0,0,.25);
 }}
 .card .label {{ color: {MUTED}; font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; }}
-.card .value {{ font-family: 'Space Grotesk', sans-serif; font-size: 1.9rem; font-weight: 700; }}
+.card .value {{ font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif; font-size: 1.9rem; font-weight: 700; }}
 .card .sub {{ color: {MUTED}; font-size: .8rem; }}
 .pill {{
     display:inline-block; padding: 3px 12px; border-radius: 999px;
